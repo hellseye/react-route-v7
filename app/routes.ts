@@ -23,9 +23,9 @@ import {
 // ] satisfies RouteConfig;
 
 export default [
-    route("/teams/:tid", "./team.tsx"),
-    route("/dashboard", "./dashboard.tsx", [
-        index("./home.tsx"),
-        route("/setting", "./setting.tsx")
+    route("teams/:tid", "./team.tsx"),
+    route("dashboard", "./dashboard.tsx", [
+        index('./home.tsx'),
+        route("settings", "./settings.tsx")
     ])
 ] satisfies RouteConfig
